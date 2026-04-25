@@ -4,11 +4,11 @@
 
 **Version 1.0** (in development) | iPhone & iPad Audio Toolkit
 
-A four-tab audio utility — stream Apple Music, record clips, identify songs with Shazam, and live-transcribe speech. Each tab demonstrates one Apple audio framework. Companion app for *Claude's X26 Swift6 Bible*.
+A four-tab audio utility — stream Apple Music, record clips, identify songs with Shazam, and live-transcribe speech. Each tab is built on one Apple audio framework. Companion app for *Claude's X26 Swift6 Bible*.
 
 ## Overview
 
-Claude's Audio Universe is a teaching demo. Five tabs, four Apple audio frameworks, no storage. Pick a tab, use the tool, send the output to wherever you want via the system share sheet. When you close the app, the session is gone — nothing persists, nothing syncs, nothing has history. The fifth tab, **Under the Hood**, lets a curious developer browse the app's own source code in-app.
+Claude's Audio Universe is a teaching tool. Five tabs, four Apple audio frameworks, no storage. Pick a tab, use the tool, send the output wherever you want via the system share sheet. When you close the app, the session is gone — nothing persists, nothing syncs, nothing has history. The fifth tab, **Under the Hood**, lets a curious developer browse the app's own source code in-app.
 
 ### Key Features
 
@@ -33,7 +33,7 @@ Claude's Audio Universe is a teaching demo. Five tabs, four Apple audio framewor
 
 ### Design Philosophy
 
-Audio Universe is a **teaching demo, not a media player.** When the app loses focus — user backgrounds it or switches apps — audio stops. No background mode, no Picture in Picture, no daily-driver pretensions. Apple Music exists for actual listening; this app exists to show how the audio frameworks work and to let curious developers read the source.
+Audio Universe is a **teaching tool, not a media player.** When the app loses focus — user backgrounds it or switches apps — audio stops. No background mode, no Picture in Picture, no daily-driver pretensions. Apple Music exists for actual listening; this app exists to teach the audio frameworks and to let curious developers read the source.
 
 Each tab owns exactly one Apple framework so the teaching point of each tab is unambiguous. There is no central app-state model, no SwiftData container, no networking layer beyond what each framework requires. The shell is deliberately quiet so the framework code in each tab speaks for itself.
 
