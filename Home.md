@@ -33,7 +33,7 @@ Claude's Audio Universe is a teaching tool. Five tabs, four Apple audio framewor
 
 ### Design Philosophy
 
-Audio Universe is a **teaching tool, not a media player.** When the app loses focus — user backgrounds it or switches apps — audio stops. No background mode, no Picture in Picture, no daily-driver pretensions. Apple Music exists for actual listening; this app exists to teach the audio frameworks and to let curious developers read the source.
+Audio Universe is a **media player that is also a teaching device.** Stream actually streams Apple Music, Record actually records, Identify actually identifies, Transcribe actually transcribes. The teaching layer rides on top — design rationale callouts and an in-app source tour — without changing what the app does. The only behavioral constraint is **focus-only audio**: when the app loses focus, audio stops. No background mode, no Picture in Picture.
 
 Each tab owns exactly one Apple framework so the teaching point of each tab is unambiguous. There is no central app-state model, no SwiftData container, no networking layer beyond what each framework requires. The shell is deliberately quiet so the framework code in each tab speaks for itself.
 

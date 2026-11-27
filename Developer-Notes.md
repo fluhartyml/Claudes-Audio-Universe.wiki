@@ -32,7 +32,7 @@ Not yet built:
 
 Claude's Audio Universe is a four-tab audio utility: Apple Music playback, voice recording, song identification, and live speech-to-text. Each tab is a single-session tool — nothing is stored, nothing syncs, nothing has history. Users send output to other apps (Notes, Files, Messages, Mail) via the system share sheet when they want to keep something.
 
-This is a teaching tool, not a media player. When the app loses focus, audio stops.
+A media player that is also a teaching device. Focus-only audio: when the app loses focus, audio stops.
 
 ---
 
